@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebStream Solutions · Migramos a la nube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WebStream Solutions</h1>
+    <p class="lema">De servidores en la oficina a la nube</p>
+  </header>
+
+  <main>
+    <section class="tarjeta">
+      <h2>¿Qué hemos hecho?</h2>
+      <p>Esta página está alojada en <strong>Vercel</strong> y conectada a un repositorio de <strong>GitHub</strong>.
+         Cada vez que hacemos <code>git push</code> a la rama principal, la web se vuelve a publicar sola.</p>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Servidor local vs. nube</h2>
+      <ul>
+        <li>Sin comprar hardware: pagamos solo lo que usamos.</li>
+        <li>Escala sola si llegan muchas más visitas.</li>
+        <li>El proveedor se encarga del mantenimiento.</li>
+        <li>Sigue funcionando aunque se vaya la luz en la oficina.</li>
+      </ul>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Prueba de JavaScript</h2>
+      <p>Hora de carga de la página: <span id="hora">--:--:--</span></p>
+      <button id="boton">Simular visita</button>
+      <p>Visitas simuladas: <span id="contador">0</span></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Práctica DASP · UT03 La Nube · Alfonso Sobrino Sanz y Adrián Cambronera González</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
