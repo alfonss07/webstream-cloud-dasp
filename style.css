@@ -78,3 +78,18 @@ footer {
   color: #5a6475;
   padding: 20px;
 }
+
+/* Versión 2 */
+.version {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #f5b301;
+  color: #1d2533;
+  font-weight: bold;
+}
+
+.novedad {
+  border-left: 6px solid #f5b301;
+}
